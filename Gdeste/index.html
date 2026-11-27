@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gdeste</title>
-    <link rel="stylesheet" href="Gdeste.css">
+    <link rel="stylesheet" href="CSS/Gdeste.css">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
         </style>
@@ -16,9 +16,7 @@
     <!--barra de navegação-->
 
     <header id="header" class="header">
-        <div id="logo" class="logo">
-            <img src="img/gdeste.png" class="img-logo-cabecalho">
-        </div>
+        <img src="../img/gdeste.png" class="img-logo-cabecalho">
         <div id="options" class="options">
             <p class="option-text"><a href="#NOS" class="option-button">NÓS</a> </p>
             <p class="option-text"><a href="#EQUIPES" class="option-button">EQUIPES</a></p>
@@ -34,30 +32,32 @@
 
     <!--Conteúdo principal-->
 
-    <main class="conteudo">
+    <main>
 
         <!--O que fazemos-->
 
         <section class="NOS" id="NOS">
-            <div class="div-text-nos"><h1 class="text-nos">O QUE FAZEMOS</h1></div>
-            <div class="info"><p class="text-info">O GDESTE trabalha em três linhas de projetos</p></div>
+            <div class="div-title-section">
+                <h1 class="title-section">O QUE FAZEMOS</h1>
+            </div>
+
             <div class="cards-info">
                 <div class="div-cards">
                     <section class="desc-card"><p class="desc">DESENVOLVIMENTO E INOVAÇÃO</p></section>
-                    <div class="iconespartesuperiora"><img src="./img/desenvolvimento (1).png" class="iconestopo"></div>
-                    <section class="text-card"><p class="text">Temos aprovado projetos na área de Desenvolvimento e Inovação por meio de editais disponibilizados pelas agências de fomento federais.</p></section>
+                    <img src="../img/desenvolvimento (1).png" class="icon">
+                    <section class="section-text-card"><p class="text-card">Temos aprovado projetos na área de Desenvolvimento e Inovação por meio de editais disponibilizados pelas agências de fomento federais.</p></section>
                 </div>
 
                 <div class="div-cards">
                     <section class="desc-card"><p class="desc">PESQUISA</p></section>
-                    <div class="iconespartesuperiora"><img src="./img/iconecerebro.png" class="iconestopo"></div>
-                    <section class="text-card"><p class="text">Contamos com inúmeros projetos no âmbito da Pesquisa por meio de programas institucionais como PIBIC e PIBITI. </p></section>
+                    <img src="../img/iconecerebro.png" class="icon">
+                    <section class="section-text-card"><p class="text-card">Contamos com inúmeros projetos no âmbito da Pesquisa por meio de programas institucionais como PIBIC e PIBITI. </p></section>
                 </div>
                 
                 <div class="div-cards">
                     <section class="desc-card"><p class="desc">MINICURSOS E TUTORIAIS</p></section>
-                    <div class="iconespartesuperiora"><img src="./img/livros2.png" class="iconestopo"></div>
-                    <section class="text-card"><p class="text">Visando expandir o conhecimento e ter uma experiência educacional promovemos minicursos.</p></section>
+                    <img src="../img/livros2.png" class="icon">
+                    <section class="section-text-card"><p class="text-card">Visando expandir o conhecimento e ter uma experiência educacional promovemos minicursos.</p></section>
                 </div>
             </div>
         </section>
@@ -67,13 +67,15 @@
         <!--Equipes-->
         
         <section class="EQUIPES" id="EQUIPES">
-            <div class="div-text-equipes"><h1 class="text-equipes">NOSSAS EQUIPES</h1></div>
+            <div class="div-title-section">
+                <h1 class="title-section">NOSSAS EQUIPES</h1>
+            </div>
 
             <div class="div-equipes" id="div-equipes">
                 <section class="equipe" id="equipe">
                     <div class="info-equipe">
                         <p class="text-equipe">TIME DE HARDWARE</p>
-                        <img src="img/seta-baixo.png" class="seta-equipes" id="seta-equipes"></button>
+                        <img src="../img/seta-baixo.png" class="seta-equipes" id="seta-equipes"></button>
                     </div>
                     <div class="list-members" id="list-members" data-time="Hardware">
                         <p class="null-member">Nenhum membro</p>
@@ -83,7 +85,7 @@
                 <section class="equipe" id="equipe">
                     <div class="info-equipe">
                         <p class="text-equipe">TIME DE SOFTWARE</p>
-                        <img src="img/seta-baixo.png" class="seta-equipes" id="seta-equipes">
+                        <img src="../img/seta-baixo.png" class="seta-equipes" id="seta-equipes">
                     </div>
                    <div class="list-members" id="list-members" data-time="Software">
                         <p class="null-member">Nenhum membro</p>
@@ -93,7 +95,7 @@
                 <section class="equipe" id="equipe">
                     <div class="info-equipe">
                         <p class="text-equipe">TIME DE DESIGN</p>
-                        <img src="img/seta-baixo.png" class="seta-equipes" id="seta-equipes">
+                        <img src="../img/seta-baixo.png" class="seta-equipes" id="seta-equipes">
                     </div>
                     <div class="list-members" id="list-members" data-time="Design">
                         <p class="null-member">Nenhum membro</p>
@@ -103,7 +105,7 @@
                 <section class="equipe" id="equipe">
                     <div class="info-equipe">
                         <p class="text-equipe">TIME DE ORIENTADORES</p> 
-                        <img src="img/seta-baixo.png" class="seta-equipes" id="seta-equipes">
+                        <img src="../img/seta-baixo.png" class="seta-equipes" id="seta-equipes">
                     </div>
                     <div class="list-members" id="list-members" data-time="Orientadores">
                         <p class="null-member">Nenhum membro</p>
@@ -117,8 +119,8 @@
         <!--Publicações-->
 
         <section class="PUBLICACOES" id="PUBLICACOES">
-            <div class="div-text-publicacoes"><h1 class="text-publicacoes">PUBLICAÇÕES</h1></div>
-            <div class="div-publicacoes">
+            <div class="div-title-section"><h1 class="title-section">PUBLICAÇÕES</h1></div>
+            <div class="list-publications">
                Nenhuma publicação
             </div>
             <a class="div-button-more-publication" id="div-button-more-publication" href="Publicacoes-Gdeste/Publicacoes-Gdeste.html"> <button type="button" class="button-ver-mais" >VER MAIS</button></a>
@@ -135,20 +137,20 @@
         <!--Instalação-->
 
         <section class="INSTALACAO" id="INSTALACAO">
-            <div class="background-img-1">
-
+            <div class="div-title-section">
+                <h1 class="title-section">INSTALAÇÃO</h1>
             </div>
-            <div class="div-text-instalacao"><h1 class="text-instalacao">INSTALAÇÃO</h1></div>
+            
             <div class="div-imagens-lab">
                 <div class="imagens-lab">
-                    <div class="plate-img"><img src="img/imgLab1.jpg" class="img-lab"></div>
-                    <div class="plate-img"><img src="img/imgLab2.png" class="img-lab"></div>
-                    <div class="plate-img"><img src="img/imgLab3.jpg" class="img-lab"></div>
+                    <div class="plate-img"><img src="../img/imgLab1.jpg" class="img-lab"></div>
+                    <div class="plate-img"><img src="../img/imgLab2.png" class="img-lab"></div>
+                    <div class="plate-img"><img src="../img/imgLab3.jpg" class="img-lab"></div>
                 </div>
                 <div class="imagens-lab">
-                    <div class="plate-img"><img src="img/imgLab1.jpg" class="img-lab"></div>
-                    <div class="plate-img"><img src="img/imgLab2.png" class="img-lab"></div>
-                    <div class="plate-img"><img src="img/imgLab3.jpg" class="img-lab"></div>
+                    <div class="plate-img"><img src="../img/imgLab1.jpg" class="img-lab"></div>
+                    <div class="plate-img"><img src="../img/imgLab2.png" class="img-lab"></div>
+                    <div class="plate-img"><img src="../img/imgLab3.jpg" class="img-lab"></div>
                 </div>   
             </div>
         </section>
@@ -158,30 +160,41 @@
         <!--Institucional-->
 
         <section class="NOS" id="INSTITUCIONAL">
-            <div class="div-text-nos"><h1 class="text-nos">INSTITUCIONAL</h1></div>
+            <div class="div-title-section">
+                <h1 class="title-section">INSTITUCIONAL</h1>
+            </div>
             <div class="cards-info">
                 <div class="div-cards">
-                    <div class="iconespartesuperiora"><img src="./img/desenvolvimento (1).png" class="iconestopo"></div>
-                    <p class="cardtitulo">MISSÃO</p>
-                    <section class="text-card"><p class="text">Produzir artigos paralelamente ao desenvolvimento de protótipos focados nas áreas de conhecimento em voga no laboratório.</p></section>
+                    <img src="../img/desenvolvimento (1).png" class="icon">
+                    <p class="title-card">MISSÃO</p>
+                    <section class="section-text-card">
+                        <p class="text-card">Produzir artigos paralelamente ao desenvolvimento de protótipos focados nas áreas de conhecimento em voga no laboratório.</p>
+                    </section>
                 </div>
 
                 <div class="div-cards">
-                    <div class="iconespartesuperiora"><img src="./img/iconecerebro.png" class="iconestopo"></div>
-                    <p class="cardtitulo">VISÃO</p>
-                    <section class="text-card"><p class="text">Tornar-se padrão de excelência na produção científica, bem como no desenvolvimento de soluções tecnológicas. </p></section>
+                    <img src="../img/iconecerebro.png" class="icon">
+                    <p class="title-card">VISÃO</p>
+                    <section class="section-text-card">
+                        <p class="text-card">Tornar-se padrão de excelência na produção científica, bem como no desenvolvimento de soluções tecnológicas. </p>
+                    </section>
                 </div>
                 
                 <div class="div-cards">
-                    <div class="iconespartesuperiora"><img src="./img/livros2.png" class="iconestopo"></div>
-                    <p class="cardtitulo">HISTÓRIA</p>
-                    <section class="text-card"><p class="text">Visando expandir o conhecimento e ter uma experiência educacional promovemos minicursos.</p>  <button class="button-ver-mais" id="button-ver-mais">VER MAIS</button> </section>
+                    <img src="../img/livros2.png" class="icon">
+                    <p class="title-card">HISTÓRIA</p>
+                    <section class="section-text-card">
+                        <p class="text-card">Visando expandir o conhecimento e ter uma experiência educacional promovemos minicursos.</p> 
+                    </section>
+                    <button class="button-ver-mais" id="button-ver-mais">VER MAIS</button>
                 </div>
 
                 <div class="div-cards">
-                    <div class="iconespartesuperiora"><img src="./img/livros2.png" class="iconestopo"></div>
-                    <p class="cardtitulo">VALORES</p>
-                    <section class="text-card"><p class="text">Compromisso com o resultado, gerenciamento dos recursos, saúde no ambiente de trabalho, boa comunicação entre as áreas, transparência e ética.</p></section>
+                    <img src="../img/livros2.png" class="icon">
+                    <p class="title-card">VALORES</p>
+                    <section class="section-text-card">
+                        <p class="text-card">Compromisso com o resultado, gerenciamento dos recursos, saúde no ambiente de trabalho, boa comunicação entre as áreas, transparência e ética.</p>
+                    </section>
                 </div>
             </div>
 
@@ -207,7 +220,7 @@
     <!--Rodapé-->
 
     <footer class="footer">
-        <div class="div-img-instituto"><img src="img/Fortaleza_logo_horizontal_colorida.png" class="logo-instituto"></div>
+        <div class="div-img-instituto"><img src="../img/Fortaleza_logo_horizontal_colorida.png" class="logo-instituto"></div>
         <div class="div-localizacao">
             <p class="text-endereco">ENDEREÇO</p>
             <div class="endereco">
@@ -220,22 +233,22 @@
             <div class="contatos">
                 <p><a href="https://contacts.google.com/gestao@gdeste.ifce.edu.br">gestao@gdeste.ifce.edu.br</a></p>
                 <div class="div-redes">
-                   <a href="https://www.instagram.com/gdeste_ifce/"> <img src="img/instagram.png" class="logo-redes"> </a>
-                   <a href="https://www.facebook.com/gdestetelecom/?locale=pt_BR"> <img src="img/facebook.png" class="logo-redes"> </a>
-                   <a href="https://x.com/gdestetelecom/status/1222900354347483139"> <img src="img/twitter-x-jyw81k7vr85ry57c7ym2d.webp" class="logo-redes"></a>
-                    <a href="https://www.linkedin.com/company/gdeste/home/"><img src="img/linkedin.webp" class="logo-redes"></a>
+                   <a href="https://www.instagram.com/gdeste_ifce/"> <img src="../img/instagram.png" class="logo-redes"> </a>
+                   <a href="https://www.facebook.com/gdestetelecom/?locale=pt_BR"> <img src="../img/facebook.png" class="logo-redes"> </a>
+                   <a href="https://x.com/gdestetelecom/status/1222900354347483139"> <img src="../img/twitter-x-jyw81k7vr85ry57c7ym2d.webp" class="logo-redes"></a>
+                    <a href="https://www.linkedin.com/company/gdeste/home/"><img src="../img/linkedin.webp" class="logo-redes"></a>
                 </div>
             </div>
         </div>
         <div class="div-laboratorio">
-            <img src="img/gdeste.png" class="img-logo-rodape">
+            <img src="../img/gdeste.png" class="img-logo-rodape">
             <p>© GDESTE 2010-2026</p>
         </div>
     </footer>
 
     <!--Fim do rodapé-->
 
-<script src="GdesteLayout.js"></script>
-<script src="Gdeste.js"></script>
+<script src="JS/GdesteLayout.js"></script>
+<script src="JS/Gdeste.js"></script>
 </body>
 </html>
