@@ -1,0 +1,211 @@
+@media (max-width: 1200px){
+    .NOS{
+        height: 1000px;
+    }
+
+    .cards-info-1{
+        max-width: 67%;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        align-items: center;
+        justify-items: center;
+        column-gap: 1px;
+        row-gap: 40px;
+
+    }
+
+    .div-cards-1{
+        grid-column:span 2;
+    }
+
+    .div-cards-1:nth-child(3){
+        grid-column: 2 / 4;
+    }
+
+    .PUBLICACOES{
+        height: 1040px;
+    }
+
+    .list-publications{
+        max-width: 67%;
+        height: auto;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        align-items: center;
+        justify-items: center;
+        column-gap: 1px;
+        row-gap: 40px;
+    }
+
+    .publication{
+        grid-column:span 2;
+    }
+
+     .publication:nth-child(3){
+        grid-column: 2 / 4;
+    }
+
+
+    .INSTITUCIONAL{
+        height: 1000px;
+    }
+
+    .cards-info-2{
+        max-width: 67%;      
+        display: grid;
+        grid-template-columns: repeat(4, 2fr);
+        align-items: center;
+        justify-items: center;
+        column-gap: 20px;
+        row-gap: 40px;
+    }
+
+    .div-cards-2{
+        grid-column:span 2;
+    }
+}
+
+@media (max-width: 992px){
+    .options{
+        display:none;
+    }
+
+    .NOS{
+        height: 1400px;
+    }
+
+    .cards-info-1{
+        height: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .PUBLICACOES{
+        height: 1460px;
+    }
+
+    .list-publications{
+        height: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+     .INSTITUCIONAL{
+        height: 1800px;
+    }
+
+    
+    .cards-info-2{
+        gap: 40px;
+        height: auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .footer{
+        padding-top: 30px;
+        height: 280px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+        justify-items: center;
+        grid-template-areas:
+        "contato endereco"
+        "instituto laboratorio" ;
+    }
+    .div-comunicacao{
+        grid-area: contato;
+    }
+
+    .logo-intituto{
+        grid-area: instituto;
+    }
+
+    .div-localizacao{
+        grid-area: endereco;
+    }
+
+    .div-laboratorio{
+        grid-area: laboratorio;
+    }
+}
+
+@media (max-width: 768px){
+    .div-title-section{
+        height: auto;
+    }
+    .title-section{
+        font-size: 54px;
+    }
+
+    .NOS{
+        height: 1360px;
+    }
+
+    .cards-info-1{
+        margin-top: 30px;
+    }
+
+    .EQUIPES{
+        height: 550px;
+    }
+
+    .div-equipes{
+        margin-top: 30px;
+    }
+
+    .PUBLICACOES{
+        height: 1440px;
+    }
+
+    .INSTALACAO{
+        height: 560px;
+    }
+
+    .div-imagens-lab{
+        margin-top: 20px;
+    }
+
+    .INSTITUCIONAL{
+        height: 1770px
+    }
+}
+
+@media (max-width: 576px){
+    .title-section{
+        font-size: 50px;
+    }
+
+    .footer{
+        height: 550px;
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .div-comunicacao{
+        align-items: center;
+    }
+
+
+    .logo-intituto{
+        grid-area: instituto;
+    }
+
+    .div-localizacao{
+        align-items: center;
+    }
+
+    .div-laboratorio{
+        align-items: center;
+    }
+
+}
