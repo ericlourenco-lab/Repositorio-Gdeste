@@ -40,108 +40,6 @@ p{
     font-family: roboto;
 }
 
-/*titulo das seções*/
-
-.div-title-section{
-    width: 80%;
-    height: 90px;
-    margin-top: 30px;
-}
-
-.title-section{
-    font-family: roboto;
-    font-size:70px ;
-    font-weight: 400;
-    font-weight: bold;
-    margin:0;
-    margin-bottom: 10px;
-    padding:0;
-    font-size: 70px;
-    text-align: center;
-    color: #14213D;
-}
-
-/*Fim dos titulos das seções*/
-
-/*Cards de O que fazemos e Institucional*/
-
-.title-card{
-    margin:0;
-    margin-top:15px;
-    align-items: center;
-    color: #3455B7;
-    font: bolder;
-    font-size: 20px;
-    text-align: center;
-}
-
-.icon{
-    margin-top: 20px;
-    width: 60px;
-}
-
-.div-cards-1{
-    height: 360px;
-    width: 310px;
-    border:transparent;
-    background-color: white;
-    display:flex;
-    justify-content:start;
-    align-items: center;
-    flex-direction: column;
-    border-radius: 10px;
-    box-shadow: 1px 1px 30px rgb(0, 0, 0);
-}
-
-.div-cards-2{
-    height: 360px;
-    width: 310px;
-    border:transparent;
-    background-color: white;
-    display:flex;
-    justify-content:start;
-    align-items: center;
-    flex-direction: column;
-    border-radius: 10px;
-    box-shadow: 1px 1px 30px rgb(0, 0, 0);
-}
-
-.desc-card{
-    height: 80px;
-    width: 100%;
-    background-color: #14213D;
-    border-radius: 10px 10px 0px 0px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: white;
-}
-
-.desc{
-    width: 50%;
-    text-align: center;
-    font-family: "JetBrains Mono", monospace;
-}
-
-.section-text-card{
-    width: 100%;
-    height:150px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: start;
-}
-
-.text-card{
-    margin:0;
-    margin-top: 15px;
-    width: 75%;
-    font-size: 18px;
-    text-align: center;
-}
-
-/*Fim dos cards*/
-
 /*Cabeçalho*/
 
 .header{
@@ -189,6 +87,97 @@ p{
 
 /*Fim Do Cabeçalho*/
 
+/*Seções Oque fazemos e Institucional*/
+
+.div-title-section{
+    width: 80%;
+    height: 90px;
+    margin-top: 30px;
+}
+
+.title-section{
+    font-family: roboto;
+    font-size:70px ;
+    font-weight: 400;
+    font-weight: bold;
+    margin:0;
+    margin-bottom: 10px;
+    padding:0;
+    font-size: 70px;
+    text-align: center;
+    color: #14213D;
+}
+
+
+/*Fim das seções*/
+
+/*Cards de O que fazemos e Institucional*/
+.card{
+    height: 360px;
+    width: 300px;
+    flex-shrink: 0;
+    border:transparent;
+    background-color: white;
+    display:flex;
+    justify-content:start;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+}
+
+.title-card{
+    margin:0;
+    margin-top:15px;
+    align-items: center;
+    color: #3455B7;
+    font: bolder;
+    font-size: 20px;
+    text-align: center;
+}
+
+.icon{
+    margin-top: 20px;
+    width: 60px;
+}
+
+
+.desc-card{
+    height: 80px;
+    width: 100%;
+    background-color: #14213D;
+    border-radius: 10px 10px 0px 0px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.desc{
+    width: 50%;
+    text-align: center;
+    font-family: "JetBrains Mono", monospace;
+}
+
+.section-text-card{
+    width: 100%;
+    height:150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+}
+
+.text-card{
+    margin:0;
+    margin-top: 15px;
+    width: 75%;
+    font-size: 18px;
+    text-align: center;
+}
+
+/*Fim dos cards*/
+
 /*Pagina O que Fazemos*/
 
 .NOS{
@@ -201,18 +190,36 @@ p{
     align-items: center;
     flex-direction: column;
     scroll-margin-top:80px;
-    
 }
 
 .cards-info-1{
-    margin-top: 60px;
-    height: 360px;
-    width: 80%;
+    margin-top: 40px; 
     display: flex;
-    align-items: center;
-    justify-content: center;
     flex-direction: row;
-    gap: 4%;
+    gap: 30px;
+    transition: all 0.2s ease;
+    scroll-behavior: smooth;
+}
+
+.div-buttons-navigate-1{
+    padding: 2px;
+    margin-top: 15px;
+    display: none;
+    gap: 15px;
+}
+
+.button-navigate-1{
+    height: 25px;
+    width: 25px;
+    background-color: #ffffff;
+    border: 0;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+    transition: all 0.2s ease;
+}
+
+.button-navigate-1:hover{
+    background-color: #c4c4c4;
 }
 
 /*Fim da pagina O que fazemos*/
@@ -576,20 +583,40 @@ p{
     height: 600px;
     width: 100%;
     display: flex;
-    overflow: hidden;
-    position:relative;
     align-items: center;
     justify-content: start;
     flex-direction: column;
-    gap: 40px;
     scroll-margin-top: 80px;
 }
 
 .cards-info-2{
-    width: 80%;
+    margin-top: 40px;
     display: flex;
-    justify-content: center;
-    gap:4%
+    flex-direction: row;
+    gap: 30px;
+    transition: all 0.2s ease;
+    scroll-behavior: smooth;
+}
+
+.div-buttons-navigate-2{
+    padding: 2px;
+    margin-top: 15px;
+    display: none;
+    gap: 15px;
+}
+
+.button-navigate-2{
+    height: 25px;
+    width: 25px;
+    background-color: #ffffff;
+    border: 0;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+    transition: all 0.2s ease;
+}
+
+.button-navigate-2:hover{
+    background-color: #c4c4c4;
 }
 
 .button-ver-mais{
