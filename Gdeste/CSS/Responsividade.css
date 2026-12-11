@@ -95,6 +95,22 @@
     .title-section{
         font-size: 50px;
     }
+    
+    .NOS{
+        height: 570px;
+    }
+
+    .EQUIPES{
+        height:520px
+    }
+
+    .INSTALACAO{
+        height: 560px;
+    }
+    
+    .INSTITUCIONAL{
+        height: 570px;
+    }
 
     .footer{
         height: 550px;
@@ -122,4 +138,10 @@
         align-items: center;
     }
 
+}
+
+@media (max-width: 527px) {
+    .title-section{
+        font-size: 40px;
+    }
 }
